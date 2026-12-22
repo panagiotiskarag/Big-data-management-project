@@ -1,3 +1,4 @@
+//Spark on Kubernetes Job Submission for Query 3 (Cluster Mode, 4 Executors)
 #!/bin/bash
 
 spark-submit \
