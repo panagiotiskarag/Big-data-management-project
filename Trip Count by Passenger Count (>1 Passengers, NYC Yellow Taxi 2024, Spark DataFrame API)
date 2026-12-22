@@ -1,4 +1,4 @@
-// Query1DataFrame.java
+// Trip Count by Passenger Count (>1 Passengers, NYC Yellow Taxi 2024, Spark DataFrame API)
 package org.example;
 
 import org.apache.spark.sql.*;
