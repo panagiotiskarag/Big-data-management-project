@@ -1,4 +1,4 @@
-//κωδικας Q1 ME RDD API Ζητουμενο 3
+//Trip Comparison by Borough (2015 vs. 2024, Full Outer Join, Spark RDD API)
 package org.example;
 
 import org.apache.spark.SparkConf;
