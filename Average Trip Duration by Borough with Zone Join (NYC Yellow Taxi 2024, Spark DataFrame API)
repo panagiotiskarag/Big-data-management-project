@@ -1,4 +1,4 @@
-//Δημιουργία αρχείου για DataFrame API ζητουμενο 5
+//Average Trip Duration by Borough with Zone Join (NYC Yellow Taxi 2024, Spark DataFrame API)
 package org.example;
 
 import org.apache.spark.sql.*;
