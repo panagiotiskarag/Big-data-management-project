@@ -1,4 +1,4 @@
-//Q3 ζητουμενο 5
+//Trip Count and Average Duration by Hour (NYC Yellow Taxi 2024, Spark DataFrame API)
 package org.example;
 
 import org.apache.spark.sql.Dataset;
