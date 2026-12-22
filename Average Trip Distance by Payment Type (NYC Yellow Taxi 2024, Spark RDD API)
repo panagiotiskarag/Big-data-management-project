@@ -1,4 +1,4 @@
-//Q2 Υλοποίηση με RDD API ζητουμενο 4
+//Average Trip Distance by Payment Type (NYC Yellow Taxi 2024, Spark RDD API)
 
 package org.example;
 
