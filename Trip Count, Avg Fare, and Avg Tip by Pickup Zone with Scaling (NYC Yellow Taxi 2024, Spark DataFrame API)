@@ -1,4 +1,4 @@
-//Q6 DataFrame API με Scaling ζητουμενο 8
+//Trip Count, Avg Fare, and Avg Tip by Pickup Zone with Scaling (NYC Yellow Taxi 2024, Spark DataFrame API)
 package org.example;
 
 import org.apache.spark.sql.Dataset;
