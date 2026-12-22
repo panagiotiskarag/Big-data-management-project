@@ -1,4 +1,4 @@
-//κωδικας μετροπης σε parquet ζητουμενο 2
+//Convert CSV Datasets to Parquet on HDFS (NYC Yellow Taxi 2015/2024 & Zones)
 
 package org.example;
 
