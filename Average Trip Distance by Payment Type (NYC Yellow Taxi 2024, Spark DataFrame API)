@@ -1,4 +1,4 @@
-//Υλοποίηση με DataFrame API ζητουμενο 4
+//Average Trip Distance by Payment Type (NYC Yellow Taxi 2024, Spark DataFrame API)
 package org.example;
 
 import org.apache.spark.sql.Dataset;
