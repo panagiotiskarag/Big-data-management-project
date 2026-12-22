@@ -1,4 +1,4 @@
-//Q4 SQL API ζητουμενο 6
+//Average Trip Duration by Pickup Zone (1-180 min, NYC Yellow Taxi 2024, Spark SQL API)
 package org.example;
 
 import org.apache.spark.sql.Dataset;
