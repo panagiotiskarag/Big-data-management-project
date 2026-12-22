@@ -1,4 +1,4 @@
-//Q5 DataFrame API ζητουμενο 7
+//Average Tip by Payment Type for Tipped Trips (NYC Yellow Taxi 2024, Spark DataFrame API)
 package org.example;
 
 import org.apache.spark.sql.Dataset;
