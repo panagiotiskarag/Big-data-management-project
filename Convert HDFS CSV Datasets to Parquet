@@ -1,3 +1,4 @@
+//Convert HDFS CSV Datasets to Parquet
 from pyspark.sql import SparkSession
 
 spark = SparkSession.builder.appName("CSVtoParquet").getOrCreate()
@@ -16,4 +17,4 @@ df2015.write.mode("overwrite").parquet(f"{base_output}/tripdata2015")
 df2024.write.mode("overwrite").parquet(f"{base_output}/tripdata2024")
 dfzones.write.mode("overwrite").parquet(f"{base_output}/zones")
 
-print("✅ Parquet αρχεία δημιουργήθηκαν επιτυχώς.")
+print(" Parquet αρχεία δημιουργήθηκαν επιτυχώς.")
