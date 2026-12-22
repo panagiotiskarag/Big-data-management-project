@@ -1,4 +1,4 @@
-//Query 3 με SQL API ζητουμενο 5
+//Trip Count and Average Duration by Hour (NYC Yellow Taxi 2024, Spark SQL API)
 package org.example;
 
 import org.apache.spark.sql.Dataset;
